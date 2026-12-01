@@ -178,7 +178,7 @@ All numbers are from the CI profile on this corpus.
 5. **Lexical matching fails on vocabulary mismatch.** 3 of the 5 deliberately paraphrased questions are refused: "wire transfer" vs "bank transfer", "refused" vs "rejected", "cut my bill" vs "reduces cost". This is what the neural embedder and cross-encoder in the local profile are for. Compare the two tables above.
 6. **Contextual headers (prefixing each chunk with "Doc > Section") were inconclusive.** Answer accuracy was 79.2% with headers and 75.0% without, but that's 2 questions out of 48, and MRR was slightly higher without them. Too small a sample to claim a win.
 
-## Bring your own docs
+## Bringing our own docs
 
 ```bash
 askdocs ingest path/to/your/docs --config configs/local.yaml   # .md .txt .html .pdf
